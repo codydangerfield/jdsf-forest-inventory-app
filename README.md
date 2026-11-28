@@ -44,7 +44,7 @@ Select a CAL FIRE Timber Harvest Plan:
 
 ### Stand Table and AOI Summary
 
-![Stand Table controls](images/UI_Stand_Table_Inputs.png)
+<img src="images/UI_Stand_Table_Inputs.png" width="25%" alt="Stand Table controls">
 
 ![Stand Table chart by DBH class](images/UI_Stand_Table_Barchart.png)
 

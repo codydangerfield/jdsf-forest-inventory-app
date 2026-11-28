@@ -5,10 +5,13 @@
 !/app.R
 !/data/
 !/data/**
+!/images/
+!/images/**
 !/www/
 !/www/**
 
 # These generated viewers and the unused JPG logo are not read by app.R.
+/images/UI.png
 /www/MTS_Logo.jpg
 /www/recmap/*.html
 /www/recmap/*.mapml

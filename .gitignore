@@ -1,0 +1,16 @@
+# Keep this repository limited to the Shiny app and its runtime assets.
+/*
+!/.gitignore
+!/README.md
+!/app.R
+!/data/
+!/data/**
+!/www/
+!/www/**
+
+# These generated viewers and the unused JPG logo are not read by app.R.
+/www/MTS_Logo.jpg
+/www/recmap/*.html
+/www/recmap/*.mapml
+/data/JDSF_Roads.gdb/*.lock
+/data/JDSF_Watercourses.gdb/*.lock
